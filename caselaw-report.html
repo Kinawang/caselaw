@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>拒不支付劳动报酬罪经典案例检索报告（2020年以后）</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "PingFang SC", "Microsoft YaHei", "宋体", sans-serif; background: #f8f9fa; color: #222; line-height: 1.8; font-size: 15px; }
+  .container { max-width: 900px; margin: 0 auto; padding: 20px 16px 60px; }
+
+  /* 顶部标题区 */
+  .header { background: linear-gradient(135deg, #1a3a5c, #2c6a9e); color: #fff; padding: 36px 32px; border-radius: 12px; margin-bottom: 28px; }
+  .header h1 { font-size: 24px; font-weight: bold; margin-bottom: 10px; }
+  .header .meta { font-size: 13px; opacity: 0.85; line-height: 2; }
+  .header .meta span { margin-right: 20px; }
+
+  /* 目录 */
+  .toc { background: #fff; border: 1px solid #e0e6ed; border-radius: 10px; padding: 24px 28px; margin-bottom: 28px; }
+  .toc h2 { font-size: 17px; font-weight: bold; color: #1a3a5c; margin-bottom: 14px; border-bottom: 2px solid #1a3a5c; padding-bottom: 8px; }
+  .toc ol { list-style: none; counter-reset: toc; }
+  .toc li { counter-increment: toc; padding: 5px 0; border-bottom: 1px dashed #eee; }
+  .toc li:last-child { border-bottom: none; }
+  .toc li::before { content: counter(toc) "、"; color: #2c6a9e; font-weight: bold; margin-right: 6px; }
+  .toc a { color: #2c6a9e; text-decoration: none; font-size: 14px; }
+  .toc a:hover { text-decoration: underline; }
+
+  /* 章节标题 */
+  .section { background: #fff; border-radius: 10px; padding: 28px 30px; margin-bottom: 20px; border: 1px solid #e0e6ed; }
+  .section-title { font-size: 19px; font-weight: bold; color: #1a3a5c; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid #1a3a5c; }
+  .section h3 { font-size: 15px; font-weight: bold; color: #2c6a9e; margin: 20px 0 10px; }
+  .section h4 { font-size: 14px; font-weight: bold; color: #444; margin: 16px 0 8px; }
+
+  /* 要点卡片 */
+  .key-point { background: #f0f5ff; border-left: 4px solid #2c6a9e; padding: 12px 16px; margin: 10px 0; border-radius: 0 6px 6px 0; }
+  .key-point strong { color: #1a3a5c; }
+  .key-point ul { margin: 6px 0 0 20px; font-size: 14px; }
+
+  /* 案例块 */
+  .case-block { background: #fafbfc; border: 1px solid #e8ecf0; border-radius: 8px; padding: 16px 20px; margin: 14px 0; }
+  .case-block h4 { color: #1a3a5c; font-size: 14px; margin-bottom: 8px; }
+  .case-meta { font-size: 12px; color: #888; margin-bottom: 8px; background: #f0f2f5; padding: 4px 10px; border-radius: 4px; display: inline-block; }
+  .case-body { font-size: 14px; color: #333; margin-bottom: 8px; }
+  .case-verdict { font-size: 13px; color: #2c6a9e; font-weight: bold; }
+  .case-verdict span { color: #c0392b; }
+
+  /* 表格 */
+  table { width: 100%; border-collapse: collapse; font-size: 13px; margin: 12px 0; }
+  th { background: #1a3a5c; color: #fff; padding: 9px 12px; text-align: left; }
+  td { padding: 8px 12px; border-bottom: 1px solid #e8ecf0; vertical-align: top; }
+  tr:nth-child(even) td { background: #f5f7fa; }
+
+  /* 法条块 */
+  .law-block { background: #fff8f0; border: 1px solid #f0d9b5; border-radius: 8px; padding: 16px 20px; margin: 14px 0; font-size: 14px; }
+  .law-block h4 { color: #8b4513; font-size: 14px; margin-bottom: 10px; }
+  .law-block p { margin-bottom: 6px; color: #333; }
+  .law-block li { margin-left: 20px; margin-bottom: 4px; color: #333; }
+
+  /* 锚点导航 */
+  .anchor-nav { position: fixed; top: 50%; right: 20px; transform: translateY(-50%); background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 10px 8px; box-shadow: 0 2px 12px rgba(0,0,0,0.1); z-index: 100; }
+  .anchor-nav a { display: block; width: 32px; height: 32px; line-height: 32px; text-align: center; color: #2c6a9e; text-decoration: none; font-size: 12px; border-radius: 4px; transition: background 0.2s; }
+  .anchor-nav a:hover { background: #f0f5ff; }
+  .anchor-nav .divider { width: 24px; height: 1px; background: #eee; margin: 4px auto; }
+
+  /* 返回顶部 */
+  .back-top { position: fixed; bottom: 24px; right: 24px; width: 40px; height: 40px; background: #1a3a5c; color: #fff; border-radius: 50%; text-align: center; line-height: 40px; font-size: 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.2); cursor: pointer; text-decoration: none; display: block; }
+  .back-top:hover { background: #2c6a9e; color: #fff; }
+
+  /* 响应式 */
+  @media (max-width: 600px) {
+    .container { padding: 12px 10px 60px; }
+    .header { padding: 24px 18px; }
+    .section { padding: 18px 16px; }
+    .anchor-nav { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="anchor-nav">
+  <a href="#top">▲</a>
+  <div class="divider"></div>
+  <a href="#section-1" title="核心要点归纳">1</a>
+  <a href="#section-2" title="要点详解">2</a>
+  <a href="#section-3" title="案例索引">3</a>
+  <a href="#section-4" title="核心法条">4</a>
+</div>
+<a href="#top" class="back-top" id="top">▲</a>
+
+<div class="container">
+
+  <!-- 标题区 -->
+  <div class="header">
+    <h1>拒不支付劳动报酬罪经典案例检索报告</h1>
+    <p style="font-size:13px;opacity:0.9;margin-bottom:8px;">筛选条件：裁判/发布时间在2020年及以后的案件</p>
+    <div class="meta">
+      <span>📅 检索日期：2026年6月28日</span>
+      <span>📚 来源：人民法院案例库 · 最高法与人社部联合典型案例 · 最高检典型案例 · 浙江高院典型案例</span>
+    </div>
+  </div>
+
+  <!-- 目录 -->
+  <div class="toc">
+    <h2>📋 目录</h2>
+    <ol>
+      <li><a href="#section-1">一、核心要点归纳</a></li>
+      <li><a href="#section-2">二、要点详解及相关案例</a></li>
+      <li><a href="#section-3">附录：案例完整信息索引</a></li>
+      <li><a href="#section-4">核心法条索引</a></li>
+    </ol>
+  </div>
+
+  <!-- ==================== 一、核心要点归纳 ==================== -->
+  <div class="section" id="section-1">
+    <h2 class="section-title" id="anchor-1">一、核心要点归纳</h2>
+
+    <div class="key-point">
+      <strong>要点一：不具备用工主体资格的"包工头"也可构罪</strong><br>
+      不具备用工主体资格的单位或个人（包工头），违法用工且拒不支付劳动者报酬，数额较大，经政府有关部门责令支付仍不支付的，应当以拒不支付劳动报酬罪追究刑事责任。挂靠承揽工程的个人同理。
+    </div>
+
+    <div class="key-point">
+      <strong>要点二：有能力支付而不支付——收入款项优先保障工资</strong><br>
+      拖欠劳动报酬期间收到大量款项却用于公司运营而非优先支付工资的，属于"有能力支付而不支付"。承包方与发包方经济纠纷不能作为拒付理由。
+    </div>
+
+    <div class="key-point">
+      <strong>要点三：新就业形态劳动者报酬也受刑法保护</strong><br>
+      拒不支付新就业形态劳动者（网络主播等）的劳动报酬，符合刑法第276条之一规定的，依法以拒不支付劳动报酬罪定罪处罚。
+    </div>
+
+    <div class="key-point">
+      <strong>要点四：逃匿方式认定——拒接电话、失联、拒收文书均属逃匿</strong><br>
+      行为人明知人社局通知拒不配合视为逃匿；针对逃匿行为人，在其住所地/经营场所张贴责令支付文书并拍照记录的，视为"经政府有关部门责令支付"。
+    </div>
+
+    <div class="key-point">
+      <strong>要点五：单位犯罪——公司罚金+主管人员定罪+责令支付</strong><br>
+      单位拒不支付劳动报酬构成犯罪的，对直接负责的主管人员定罪处罚并对单位判处罚金。裁判作出前仍未支付的，定罪量刑同时责令支付所欠报酬。
+    </div>
+
+    <div class="key-point">
+      <strong>要点六：从宽处罚关键节点——何时支付决定能否从宽</strong><br>
+      <ul>
+        <li><strong>刑事立案前</strong>全额支付 → 可不追究刑事责任</li>
+        <li><strong>提起公诉前</strong>全额支付+谅解 → 可减轻或免除处罚</li>
+        <li><strong>一审宣判前</strong>全额支付+谅解 → 可从轻处罚+适用缓刑</li>
+        <li><strong>裁判作出前仍不支付</strong> → 不适用从宽，实刑+责令支付</li>
+        <li><strong>造成严重后果</strong>（群体上访等） → 升格法定刑，3-7年档</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ==================== 二、要点详解 ==================== -->
+  <div class="section" id="section-2">
+    <h2 class="section-title" id="anchor-2">二、要点详解及相关案例</h2>
+
+    <!-- 要点一 -->
+    <h3>要点一：不具备用工主体资格的"包工头"也可构罪</h3>
+
+    <div class="case-block">
+      <h4>配套案例1：任某拒不支付劳动报酬案</h4>
+      <div class="case-meta">案号：（2024）兵1102刑初5号 | 新疆生产建设兵团三坪垦区人民法院 | 2024.3.27判决 | 来源：最高人民法院、人力资源社会保障部联合发布（2025年1月22日）</div>
+      <div class="case-body">任某无施工资质，挂靠新疆某建业公司承接工程，发包方已足额拨付910万余元，制作虚假工资表挪用，拖欠13名农民工30万余元，责令后关闭手机逃匿。一审宣判前全额支付取得谅解。</div>
+      <div class="case-verdict">判决：有期徒刑一年，缓刑二年，罚金2万元</div>
+    </div>
+
+    <div class="case-block">
+      <h4>配套案例2：刘某某拒不支付劳动报酬案</h4>
+      <div class="case-meta">建德市人民法院 | 2019年判决 | 2022年12月浙江省高级人民法院典型案例发布</div>
+      <div class="case-body">刘某某挂靠某科技公司承接影院装修工程，谎称工程款未结清，拖欠85名工人42.77万元，签字确认《限期改正指令书》后仍不支付。经查有能力支付而不支付。</div>
+      <div class="case-verdict">判决：有期徒刑一年，缓刑一年六个月，罚金2万元</div>
+    </div>
+
+    <!-- 要点二 -->
+    <h3>要点二：有能力支付而不支付——收入款项优先保障工资</h3>
+
+    <div class="case-block">
+      <h4>配套案例1：江西某光电有限公司拒不支付劳动报酬案</h4>
+      <div class="case-meta">案号：（2024）赣0828刑初93号 | 万安县人民法院 | 2024.7.16判决 | 来源：入库案例（入库日期：2025年1月26日）</div>
+      <div class="case-body">某光电公司拖欠8名员工12万余元，期间收到政府装修补贴73万+售卖空调10万+其他款项（合计83万+），绝大部分用于运营未优先付薪。经人社局责令仍不支付。</div>
+      <div class="case-verdict">判决：被告单位罚金1万；黄某有期徒刑一年二个月罚金1万；责令支付12万余元</div>
+    </div>
+
+    <div class="case-block">
+      <h4>配套案例2：陈某某拒不支付劳动报酬案</h4>
+      <div class="case-meta">案号：（2022）桂01刑终637号 | 南宁市中级人民法院（二审） | 2022.10.11 | 来源：入库案例（入库日期：2025年1月26日）</div>
+      <div class="case-body">裁判要旨：承包方应当优先保证工人工资足额发放，与发包方存在经济纠纷应通过其他合法方式处理，不能以此作为拖欠工资的理由。</div>
+    </div>
+
+    <!-- 要点三 -->
+    <h3>要点三：新就业形态劳动者报酬也受刑法保护</h3>
+
+    <div class="case-block">
+      <h4>配套案例：金某拒不支付劳动报酬案</h4>
+      <div class="case-meta">案号：（2024）浙0702刑初421号 | 义乌市人民法院 | 2024.4.16判决 | 来源：入库案例（入库编号：2025-18-1-232-001）</div>
+      <div class="case-body">2021年8月5日，某传媒公司与义乌市某科技有限公司签订合作协议，约定双方合作运营"某电商直播基地"：科技公司负责提供场地和装修直播间，供传媒公司入驻运营；传媒公司负责设备采购、日常运营管理及员工工资发放，并对网络主播进行劳动管理。金某作为传媒公司法定代表人，招聘网络主播等工作人员开展直播业务。经营期间，金某陆续拖欠员工工资，2021年12月15日经义乌市人社局责令支付后仍未支付，后金某逃匿。截至2022年12月，金某共拖欠孔某等43名员工工资35万余元。案发后，科技公司负责人柳某分两次垫付金某所欠工资共计24万余元；金某被抓获归案后，其家属又存入义乌市劳动保障维权中心账户11万余元，由该中心代为付清全部拖欠工资。</div>
+      <div class="case-verdict">判决：有期徒刑九个月，缓刑一年二个月，罚金1万元</div>
+    </div>
+
+    <!-- 要点四 -->
+    <h3>要点四：逃匿方式认定——拒接电话、失联、拒收文书均属逃匿</h3>
+
+    <div class="case-block">
+      <h4>配套案例1：叶某某拒不支付劳动报酬案</h4>
+      <div class="case-meta">湖州市吴兴区人民法院 | 2022年12月浙江省高级人民法院典型案例发布</div>
+      <div class="case-body">叶某某经营代裁厂，2021年8月拖欠19名工人22.23万元后逃匿。明知被害人张某某确诊癌症且家属四处追讨，仍拒不接听电话、拒不协商，导致张某某为治病举债、2022年3月去世。虽未达到"造成严重后果"升格标准，但在原量刑档次内酌情从重。</div>
+      <div class="case-verdict">判决：有期徒刑一年九个月，罚金4万元；责令退赔全部劳动报酬</div>
+    </div>
+
+    <div class="case-block">
+      <h4>配套案例2：张某拒不支付劳动报酬案</h4>
+      <div class="case-meta">平湖市人民法院 | 2022年12月浙江省高级人民法院典型案例发布</div>
+      <div class="case-body">张某2020年5月至9月拖欠27名工人12.02万元，变更联系方式拒收法律文书。人社局将责令支付文书向其成年家属送达，视为"经责令支付"。</div>
+      <div class="case-verdict">判决：有期徒刑七个月，罚金1万元</div>
+    </div>
+
+    <!-- 要点五 -->
+    <h3>要点五：单位犯罪——公司罚金+主管人员定罪+责令支付</h3>
+
+    <div class="case-block">
+      <h4>配套案例：江苏省常州市某信息科技有限公司拒不支付劳动报酬案</h4>
+      <div class="case-meta">案号：（2024）苏0492刑初137号 | 常州经济开发区人民法院 | 2024.4.25判决 | 来源：入库案例（入库日期：2025年1月26日）</div>
+      <div class="case-body">某信息公司实际经营人冯某，拖欠4名员工42万余元，停用手机逃匿。人社局在经营场所张贴并邮寄《限期改正指令书》，仍未支付。至裁判生效仍未支付。</div>
+      <div class="case-verdict">判决：被告单位罚金6万；冯某有期徒刑一年罚金4万；责令支付42万余元</div>
+    </div>
+
+    <!-- 要点六 -->
+    <h3>要点六：从宽处罚关键节点——何时支付决定能否从宽</h3>
+
+    <div class="case-block">
+      <h4>配套案例1（免予刑事处罚）：翁某拒不支付劳动报酬案</h4>
+      <div class="case-meta">案号：（2022）粤1521刑初49号 | 海丰县人民法院 | 2022.2.15判决 | 来源：入库案例（入库编号：2025-05-1-232-002）</div>
+      <div class="case-body">翁某在广东省海丰县经营某美食城，拖欠工人洪某等3人自2020年9月至2021年2月间的工资共计3.3万元，出具欠条后一直不予支付。2021年3月18日，翁某以50万元价格出售名下房产一套。2021年3月23日，海丰县人社局责令翁某限期支付工资，翁某在规定期限内仍未支付。2021年12月26日，翁某主动向公安机关投案，如实供述自己的罪行，并付清所欠劳动报酬，取得被害人谅解。2022年1月25日，海丰县人民检察院以拒不支付劳动报酬罪对翁某提起公诉。</div>
+      <div class="case-verdict">判决：免予刑事处罚</div>
+    </div>
+
+    <div class="case-block">
+      <h4>配套案例2（缓刑）：浙江省某旅游发展有限公司拒不支付劳动报酬案</h4>
+      <div class="case-meta">案号：（2024）浙0603刑初322号 | 绍兴市柯桥区人民法院 | 2024.4.16判决 | 来源：最高人民法院、人力资源社会保障部联合发布（2025年1月22日）</div>
+      <div class="case-body">某旅游公司法定代表人王某拖欠9名劳动者41万余元，经责令仍不支付。审理期间经法院协调，家属代为足额支付。</div>
+      <div class="case-verdict">判决：被告单位罚金4万；王某有期徒刑十个月缓刑一年四个月罚金2万</div>
+    </div>
+
+    <div class="case-block">
+      <h4>配套案例3（实刑——裁判前仍不支付）：某信息公司案</h4>
+      <div class="case-meta">见要点五</div>
+      <div class="case-body">至裁判生效仍未支付42万余元 → 冯某被判实刑一年，不适用缓刑。</div>
+    </div>
+
+    <div class="case-block">
+      <h4>配套案例4（升格法定刑——造成严重后果）：柴某某拒不支付劳动报酬案</h4>
+      <div class="case-meta">案号：（2022）辽0382刑初93号 | 凌海市人民法院（一审，2022.11.16判决）| 锦州市中级人民法院（二审，2023.5.17裁定驳回上诉，维持原判）| 来源：最高人民检察院发布（2023年12月22日）</div>
+      <div class="case-body">2021年3月，柴某某与辽宁省凌海市某工程建筑公司签订房地产工程承包合同，承接工程施工。施工期间，凌海工程建筑公司已按工程进度如期足额拨付工资款，但柴某某采用制作虚假农民工工资表的方式逃避监管，将应支付给农民工的工资款项用于支付其承包的其他工程款和个人开销。截至2021年11月，柴某某共拖欠587名农民工工资共计1015万余元。期间，柴某某隐瞒凌海工程建筑公司已足额拨付工资款的事实，谎称农民工工资应由公司发放，引起300余名农民工先后五次到市、县两级政府群体性上访，造成恶劣社会影响。2022年2月14日，凌海市人社局向柴某某发出《劳动保障监察限期整改指令书》，责令其足额支付拖欠工资。柴某某采用关闭手机、更换住处、异地躲藏等方式逃避支付，在指令整改期限内仍不支付。2022年3月13日，柴某某被凌海市公安局在辽宁省朝阳市抓获归案。案发后，凌海工程建筑公司垫付了部分柴某某拖欠的工资。柴某某归案后仍不认罪悔罪，隐瞒涉案资金去向，坚持拒绝支付欠薪。</div>
+      <div class="case-verdict">判决：有期徒刑五年，罚金2万元（适用3-7年升格法定刑档，属于"造成严重后果"）</div>
+    </div>
+  </div>
+
+  <!-- ==================== 三、案例索引 ==================== -->
+  <div class="section" id="section-3">
+    <h2 class="section-title" id="anchor-3">附录：案例完整信息索引</h2>
+
+    <h3>A. 人民法院案例库入库案例（9则）</h3>
+    <table>
+      <tr><th>#</th><th>案号</th><th>裁判日期</th><th>审理法院</th><th>核心要点</th></tr>
+      <tr><td>1</td><td>（2024）赣0828刑初93号</td><td>2024.7.16</td><td>万安县法院</td><td>有能力支付而不支付</td></tr>
+      <tr><td>2</td><td>（2024）辽0323刑初70号</td><td>2024.6.12</td><td>岫岩县法院</td><td>提起公诉前付清→从宽缓刑</td></tr>
+      <tr><td>3</td><td>（2024）浙0702刑初421号</td><td>2024.4.16</td><td>义乌市法院</td><td>新就业形态劳动者报酬</td></tr>
+      <tr><td>4</td><td>（2024）浙0603刑初322号</td><td>2024.4.16</td><td>柯桥区法院</td><td>审理期间足额支付→缓刑</td></tr>
+      <tr><td>5</td><td>（2022）粤1521刑初49号</td><td>2022.2.15</td><td>海丰县法院</td><td>公诉前全额支付→免予刑事处罚</td></tr>
+      <tr><td>6</td><td>（2024）苏0492刑初137号</td><td>2024.4.25</td><td>常州经济开发区法院</td><td>单位犯罪+裁判前不支付→实刑</td></tr>
+      <tr><td>7</td><td>（2024）兵1102刑初5号</td><td>2024.3.27</td><td>三坪垦区法院</td><td>挂靠+包工头+一审前支付→缓刑</td></tr>
+      <tr><td>8</td><td>（2022）辽0382刑初93号</td><td>2022.11.16</td><td>凌海市法院</td><td>升格法定刑——587人+1015万+群体上访</td></tr>
+      <tr><td>9</td><td>（2022）桂01刑终637号</td><td>2022.10.11</td><td>南宁市中级法院</td><td>承包方发包方纠纷≠拒付理由</td></tr>
+    </table>
+
+    <h3>B. 最高人民法院、人力资源社会保障部联合发布典型案例</h3>
+    <table>
+      <tr><th>#</th><th>案例名称</th><th>发布日期</th><th>核心要点</th></tr>
+      <tr><td>1</td><td>任某拒不支付劳动报酬案</td><td>2025.1.22</td><td>挂靠+包工头+逃匿+一审前支付→缓刑</td></tr>
+      <tr><td>2</td><td>隋某拒不支付劳动报酬案</td><td>2025.1.22</td><td>提起公诉前付清→从宽缓刑</td></tr>
+      <tr><td>3</td><td>某旅游公司、王某拒不支付劳动报酬案</td><td>2025.1.22</td><td>审理期间足额支付→缓刑</td></tr>
+      <tr><td>4</td><td>某光电公司、黄某拒不支付劳动报酬案</td><td>2025.1.22</td><td>有能力支付而不支付→单位犯罪+实刑</td></tr>
+      <tr><td>5</td><td>翁某拒不支付劳动报酬案</td><td>2025.1.22</td><td>公诉前全额支付→免予刑事处罚</td></tr>
+    </table>
+
+    <h3>C. 最高人民检察院典型案例</h3>
+    <p style="font-size:13px;color:#666;margin-bottom:10px;"><strong>第一批（2023年12月22日发布，5件）</strong></p>
+    <table>
+      <tr><th>#</th><th>案例名称</th><th>核心要点</th></tr>
+      <tr><td>1</td><td>柴某某拒不支付劳动报酬案</td><td>升格法定刑——1015万+587人+群体上访</td></tr>
+      <tr><td>2</td><td>杜某某拒不支付劳动报酬案</td><td>依法监督立案</td></tr>
+      <tr><td>3</td><td>某安建劳务公司、曾某某等5人拒不支付劳动报酬案</td><td>遗漏主体追加追诉</td></tr>
+      <tr><td>4</td><td>苏某某拒不支付劳动报酬案</td><td>无资质主体事实劳动关系认定</td></tr>
+      <tr><td>5</td><td>王某、高某拒不支付劳动报酬案</td><td>遗漏被害人追加</td></tr>
+    </table>
+
+    <p style="font-size:13px;color:#666;margin:14px 0 10px;"><strong>第二批（2025年1月21日发布，6件）</strong></p>
+    <table>
+      <tr><th>#</th><th>案例名称</th><th>核心要点</th></tr>
+      <tr><td>1</td><td>余某斌拒不支付劳动报酬案</td><td>有能力支付+180人528万→从严</td></tr>
+      <tr><td>2</td><td>冉某某拒不支付劳动报酬案</td><td>有能力支付+恶劣影响→从严</td></tr>
+      <tr><td>3</td><td>M农产品有限公司、丁某某拒不支付劳动报酬案</td><td>单位犯罪追诉</td></tr>
+      <tr><td>4</td><td>刘某某涉嫌拒不支付劳动报酬不起诉案</td><td>自首+全额退赔→从宽不起诉</td></tr>
+      <tr><td>5</td><td>刘某某、钟某某涉嫌拒不支付劳动报酬不起诉案</td><td>不起诉后行政处罚衔接</td></tr>
+      <tr><td>6</td><td>A建设有限公司拒不支付劳动报酬立案监督案</td><td>行政执法与刑事司法衔接</td></tr>
+    </table>
+
+    <h3>D. 浙江省典型案例（2022年12月浙江省高级人民法院发布）</h3>
+    <table>
+      <tr><th>#</th><th>案例名称</th><th>审理法院</th><th>核心要点</th></tr>
+      <tr><td>1</td><td>叶某某拒不支付劳动报酬案</td><td>湖州市吴兴区法院</td><td>逃匿+明知工人患癌仍拒付→原档内从重</td></tr>
+      <tr><td>2</td><td>张某拒不支付劳动报酬案</td><td>平湖市法院</td><td>逃匿+变更联系方式拒收文书→向家属送达视为责令支付</td></tr>
+      <tr><td>3</td><td>刘某某拒不支付劳动报酬案</td><td>建德市法院</td><td>挂靠+有能力支付而不支付→缓刑</td></tr>
+    </table>
+  </div>
+
+  <!-- ==================== 四、核心法条 ==================== -->
+  <div class="section" id="section-4">
+    <h2 class="section-title" id="anchor-4">核心法条索引</h2>
+
+    <div class="law-block">
+      <h4>《刑法》第276条之一（现行有效）</h4>
+      <p>以转移财产、逃匿等方法逃避支付劳动者的劳动报酬或者有能力支付而不支付劳动者的劳动报酬，数额较大，经政府有关部门责令支付仍不支付的，处三年以下有期徒刑或者拘役，并处或者单处罚金；造成严重后果的，处三年以上七年以下有期徒刑，并处罚金。</p>
+      <p>单位犯前款罪的，对单位判处罚金，并对其直接负责的主管人员和其他直接责任人员，依照前款的规定处罚。</p>
+      <p>有前两款行为，尚未造成严重后果，在提起公诉前支付劳动者的劳动报酬，并依法承担相应赔偿责任的，可以减轻或者免除处罚。</p>
+    </div>
+
+    <div class="law-block">
+      <h4>《最高人民法院关于审理拒不支付劳动报酬刑事案件适用法律若干问题的解释》（法释〔2013〕3号）</h4>
+      <ul>
+        <li><strong>第二条：</strong>以逃避支付为目的的行为认定（隐匿财产、逃跑藏匿、销毁账目等）</li>
+        <li><strong>第三条：</strong>"数额较大"标准——拒不支付一名劳动者三个月以上劳动报酬且数额在五千元至二万元以上；或拒不支付十名以上劳动者劳动报酬且数额累计在三万元至十万元以上</li>
+        <li><strong>第四条：</strong>"经政府有关部门责令支付仍不支付"的认定</li>
+        <li><strong>第六条：</strong>提起公诉前支付劳动者的劳动报酬并依法承担相应赔偿责任的，可以减轻或者免除处罚</li>
+        <li><strong>第七条：</strong>不具备用工主体资格的单位或者个人的定罪</li>
+      </ul>
+    </div>
+
+    <p style="font-size:12px;color:#999;text-align:center;margin-top:20px;">
+      本报告由小虾整理 · 2026年6月28日 · 数据来源：人民法院案例库、最高人民法院、最高人民检察院、浙江省高级人民法院
+    </p>
+  </div>
+
+</div>
+
+<script>
+  // 平滑滚动
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      e.preventDefault();
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
